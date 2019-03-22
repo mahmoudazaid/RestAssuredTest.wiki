@@ -9,3 +9,5 @@ In this lesson, we just start to build the project and dependencies
 ### 4. Name the ArtifactId eg: `Rest-Assured`
 
 ### 5. Name your project Name eg: `RestAssuredTest`
+
+### 6. `CTRL+ALT+S` > Plugins> Search for Cucumber in Marketplace
